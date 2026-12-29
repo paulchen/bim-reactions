@@ -1,9 +1,12 @@
 FROM python:3.13-slim
 
 WORKDIR /app
-COPY pyproject.toml .
+COPY --from=ghcr.io/astral-sh/uv:0.14.0 /uv /usr/local/bin/uv
+COPY pyproject.toml uv.lock ./
+RUN uv sync --locked --no-dev --no-install-project
 COPY src/ src/
-RUN pip install --no-cache-dir .
+RUN uv sync --locked --no-dev --no-editable
+ENV PATH="/app/.venv/bin:${PATH}"
 
 ENV BIND_ADDRESS=0.0.0.0 PORT=6789
 EXPOSE 6789

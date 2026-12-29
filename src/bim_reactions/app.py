@@ -1,7 +1,11 @@
 import json
 
 from flask import Flask, Response, abort, request
-from werkzeug.exceptions import BadRequest, ClientDisconnected, NotImplemented as MethodNotImplemented
+from werkzeug.exceptions import (
+    BadRequest,
+    ClientDisconnected,
+)
+from werkzeug.exceptions import NotImplemented as MethodNotImplemented
 
 from .reactions.ride import reactions_for
 from .reactions.text import text_reactions_for
@@ -36,7 +40,11 @@ def read_payload():
 
 
 def json_response(payload, status=200):
-    return Response(json.dumps(payload), status=status, content_type="application/json; charset=utf-8")
+    return Response(
+        json.dumps(payload),
+        status=status,
+        content_type="application/json; charset=utf-8",
+    )
 
 
 def create_app(my_username: str, rider_reactions: dict[str, str]) -> Flask:
@@ -47,7 +55,9 @@ def create_app(my_username: str, rider_reactions: dict[str, str]) -> Flask:
     @app.before_request
     def require_post():
         if request.method != "POST":
-            raise MethodNotImplemented(description=f"Unsupported method ({request.method!r})")
+            raise MethodNotImplemented(
+                description=f"Unsupported method ({request.method!r})"
+            )
 
     @app.errorhandler(400)
     @app.errorhandler(415)
@@ -71,7 +81,9 @@ def create_app(my_username: str, rider_reactions: dict[str, str]) -> Flask:
             payload = read_payload()
         except InvalidJSON:
             return json_response([])
-        return json_response(reactions_for(keywords[0], payload, my_username, rider_reactions))
+        return json_response(
+            reactions_for(keywords[0], payload, my_username, rider_reactions)
+        )
 
     @app.post("/text")
     def text():

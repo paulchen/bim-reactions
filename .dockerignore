@@ -1,6 +1,7 @@
 **
 !Dockerfile
 !pyproject.toml
+!uv.lock
 !src/
 !src/bim_reactions/
 !src/bim_reactions/**/*.py

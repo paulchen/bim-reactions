@@ -6,10 +6,17 @@ build-backend = "setuptools.build_meta"
 name = "bim-reactions"
 version = "0.1.0"
 description = "HTTP service for ride and text reactions"
+requires-python = ">=3.13"
 dependencies = ["Flask>=3.1,<4", "gunicorn", "pydantic>=2.12,<3"]
+
+[dependency-groups]
+dev = ["pytest", "ruff", "schemathesis>=4,<5"]
 
 [tool.setuptools.packages.find]
 where = ["src"]
+
+[tool.ruff]
+target-version = "py313"
 
 [tool.pytest.ini_options]
 pythonpath = ["src"]

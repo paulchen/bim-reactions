@@ -10,7 +10,9 @@ def text_reactions_for(text, my_username):
         return ["tada"]
 
     # new fixed coupling: coupling owner my_username or other user
-    match = re.fullmatch(r"All vehicles in the fixed coupling now belong to (.+)!", text)
+    match = re.fullmatch(
+        r"All vehicles in the fixed coupling now belong to (.+)!", text
+    )
     username = match.group(1) if match else None
     if username:
         if username == my_username:
@@ -18,7 +20,9 @@ def text_reactions_for(text, my_username):
         return ["rage"]
 
     # keep fixed coupling: coupling owner my_username or other user
-    match = re.fullmatch(r"(.+) is holding on to their monopoly over this fixed coupling!", text)
+    match = re.fullmatch(
+        r"(.+) is holding on to their monopoly over this fixed coupling!", text
+    )
     username = match.group(1) if match else None
     if username:
         if username == my_username:
@@ -26,7 +30,9 @@ def text_reactions_for(text, my_username):
         return ["rage"]
 
     # break fixed coupling: coupling owner my_username or other user
-    match = re.fullmatch(r"The monopoly of (.+) in the fixed coupling has been broken!", text)
+    match = re.fullmatch(
+        r"The monopoly of (.+) in the fixed coupling has been broken!", text
+    )
     username = match.group(1) if match else None
     if username:
         if username == my_username:

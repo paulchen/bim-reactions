@@ -4,7 +4,9 @@ from ..ride_payload import RidePayload, Vehicle, parse_ride
 from .vehicle import vehicle_reactions
 
 
-def ownership_reaction(ride: RidePayload, vehicle: Vehicle, my_username, rider_reactions):
+def ownership_reaction(
+    ride: RidePayload, vehicle: Vehicle, my_username, rider_reactions
+):
     my_last = vehicle.my_same_last.timestamp if vehicle.my_same_last else None
     other = vehicle.other_same_last
     if other is not None and (my_last is None or other.ride.timestamp > my_last):

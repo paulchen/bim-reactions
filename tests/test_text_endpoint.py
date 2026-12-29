@@ -8,7 +8,10 @@ from bim_reactions.app import create_app
     [
         ("alice unlocked *First ride*!", ["tada"]),
         ("All vehicles in the fixed coupling now belong to bob!", ["rage"]),
-        ("alice is holding on to their monopoly over this fixed coupling!", ["recycle"]),
+        (
+            "alice is holding on to their monopoly over this fixed coupling!",
+            ["recycle"],
+        ),
         ("bob is holding on to their monopoly over this fixed coupling!", ["rage"]),
         ("The monopoly of alice in the fixed coupling has been broken!", ["rage"]),
         ("The monopoly of bob in the fixed coupling has been broken!", ["heart_eyes"]),

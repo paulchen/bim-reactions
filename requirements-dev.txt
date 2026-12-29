@@ -1,3 +1,0 @@
--e .
-pytest
-schemathesis>=4,<5

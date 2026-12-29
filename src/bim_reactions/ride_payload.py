@@ -1,7 +1,7 @@
 """Wire models for rocketbot_bim_common/src/ride_table.rs."""
 
-from datetime import datetime
 import re
+from datetime import datetime
 from typing import Annotated, Literal
 
 from pydantic import BaseModel, BeforeValidator, ConfigDict, Field, ValidationError

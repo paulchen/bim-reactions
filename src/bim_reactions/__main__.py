@@ -13,9 +13,12 @@ def parse_rider_reactions(value):
     except ValueError as exc:
         raise ValueError("expected a JSON object mapping riders to reactions") from exc
     if not isinstance(mapping, dict) or not all(
-        rider.strip() and isinstance(reaction, str) and reaction.strip() for rider, reaction in mapping.items()
+        rider.strip() and isinstance(reaction, str) and reaction.strip()
+        for rider, reaction in mapping.items()
     ):
-        raise ValueError("rider names and reactions must be non-blank strings in a JSON object")
+        raise ValueError(
+            "rider names and reactions must be non-blank strings in a JSON object"
+        )
     return mapping
 
 
@@ -34,7 +37,9 @@ class ReactionServer(BaseApplication):
 
 def main():
     if sys.argv[1:]:
-        raise SystemExit("Configure the service with environment variables instead of arguments.")
+        raise SystemExit(
+            "Configure the service with environment variables instead of arguments."
+        )
 
     username = os.environ.get("MY_USERNAME", "")
     if not username.strip():
