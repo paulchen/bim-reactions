@@ -1,0 +1,36 @@
+{
+  "ride_id": 24601,
+  "company": "wl",
+  "line": "U6",
+  "rider_username": "rider_05",
+  "vehicles": [
+    {
+      "vehicle_number": "2732",
+      "vehicle_type": "T1",
+      "my_same_count_streak": 1,
+      "my_same_count": 2,
+      "my_same_last": {
+        "timestamp": "2026-11-27T04:18:51.341+01:00",
+        "line": "U6"
+      },
+      "my_coupled_count_streak": 0,
+      "my_coupled_count": 0,
+      "my_coupled_last": null,
+      "other_same_count_streak": 0,
+      "other_same_count": 4,
+      "other_same_last": {
+        "rider_username": "rider_07",
+        "ride": {
+          "timestamp": "2026-01-06T05:53:04.092+01:00",
+          "line": "U6"
+        }
+      },
+      "other_coupled_count_streak": 0,
+      "other_coupled_count": 0,
+      "other_coupled_last": null,
+      "highlight_coupled_rides": false,
+      "coupling_mode": "ridden"
+    }
+  ],
+  "relative_time": "2026-11-27T06:39:40.963+01:00"
+}

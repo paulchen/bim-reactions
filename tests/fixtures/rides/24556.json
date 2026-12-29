@@ -1,0 +1,183 @@
+{
+  "ride_id": 24556,
+  "company": "oebb",
+  "line": "IC540",
+  "rider_username": "rider_02",
+  "vehicles": [
+    {
+      "vehicle_number": "4010106",
+      "vehicle_type": "Kiss 1 Kl2",
+      "my_same_count_streak": 1,
+      "my_same_count": 1,
+      "my_same_last": {
+        "timestamp": "2026-04-24T05:08:34.473+01:00",
+        "line": "IC747"
+      },
+      "my_coupled_count_streak": 0,
+      "my_coupled_count": 0,
+      "my_coupled_last": null,
+      "other_same_count_streak": 0,
+      "other_same_count": 0,
+      "other_same_last": null,
+      "other_coupled_count_streak": 1,
+      "other_coupled_count": 2,
+      "other_coupled_last": {
+        "rider_username": "rider_01",
+        "ride": {
+          "timestamp": "2025-04-19T05:11:03.613+01:00",
+          "line": "IC745"
+        }
+      },
+      "highlight_coupled_rides": false,
+      "coupling_mode": "fixed-coupling"
+    },
+    {
+      "vehicle_number": "4010206",
+      "vehicle_type": "Kiss 1 Kl2",
+      "my_same_count_streak": 0,
+      "my_same_count": 0,
+      "my_same_last": null,
+      "my_coupled_count_streak": 1,
+      "my_coupled_count": 1,
+      "my_coupled_last": {
+        "timestamp": "2026-04-24T05:08:34.473+01:00",
+        "line": "IC747"
+      },
+      "other_same_count_streak": 0,
+      "other_same_count": 0,
+      "other_same_last": null,
+      "other_coupled_count_streak": 0,
+      "other_coupled_count": 2,
+      "other_coupled_last": {
+        "rider_username": "rider_01",
+        "ride": {
+          "timestamp": "2025-04-19T05:11:03.613+01:00",
+          "line": "IC745"
+        }
+      },
+      "highlight_coupled_rides": false,
+      "coupling_mode": "fixed-coupling"
+    },
+    {
+      "vehicle_number": "4010306",
+      "vehicle_type": "Kiss 1 Kl2",
+      "my_same_count_streak": 0,
+      "my_same_count": 0,
+      "my_same_last": null,
+      "my_coupled_count_streak": 1,
+      "my_coupled_count": 1,
+      "my_coupled_last": {
+        "timestamp": "2026-04-24T05:08:34.473+01:00",
+        "line": "IC747"
+      },
+      "other_same_count_streak": 0,
+      "other_same_count": 0,
+      "other_same_last": null,
+      "other_coupled_count_streak": 0,
+      "other_coupled_count": 2,
+      "other_coupled_last": {
+        "rider_username": "rider_01",
+        "ride": {
+          "timestamp": "2025-04-19T05:11:03.613+01:00",
+          "line": "IC745"
+        }
+      },
+      "highlight_coupled_rides": false,
+      "coupling_mode": "fixed-coupling"
+    },
+    {
+      "vehicle_number": "4010406",
+      "vehicle_type": "Kiss 1 Kl2",
+      "my_same_count_streak": 0,
+      "my_same_count": 0,
+      "my_same_last": null,
+      "my_coupled_count_streak": 1,
+      "my_coupled_count": 1,
+      "my_coupled_last": {
+        "timestamp": "2026-04-24T05:08:34.473+01:00",
+        "line": "IC747"
+      },
+      "other_same_count_streak": 1,
+      "other_same_count": 1,
+      "other_same_last": {
+        "rider_username": "rider_01",
+        "ride": {
+          "timestamp": "2025-04-19T05:11:03.613+01:00",
+          "line": "IC745"
+        }
+      },
+      "other_coupled_count_streak": 0,
+      "other_coupled_count": 1,
+      "other_coupled_last": {
+        "rider_username": "rider_04",
+        "ride": {
+          "timestamp": "2025-03-12T15:31:30.347+02:00",
+          "line": "IC540"
+        }
+      },
+      "highlight_coupled_rides": false,
+      "coupling_mode": "fixed-coupling"
+    },
+    {
+      "vehicle_number": "4010506",
+      "vehicle_type": "Kiss 1 Kl2",
+      "my_same_count_streak": 0,
+      "my_same_count": 0,
+      "my_same_last": null,
+      "my_coupled_count_streak": 1,
+      "my_coupled_count": 1,
+      "my_coupled_last": {
+        "timestamp": "2026-04-24T05:08:34.473+01:00",
+        "line": "IC747"
+      },
+      "other_same_count_streak": 1,
+      "other_same_count": 1,
+      "other_same_last": {
+        "rider_username": "rider_04",
+        "ride": {
+          "timestamp": "2025-03-12T15:31:30.347+02:00",
+          "line": "IC540"
+        }
+      },
+      "other_coupled_count_streak": 0,
+      "other_coupled_count": 1,
+      "other_coupled_last": {
+        "rider_username": "rider_01",
+        "ride": {
+          "timestamp": "2025-04-19T05:11:03.613+01:00",
+          "line": "IC745"
+        }
+      },
+      "highlight_coupled_rides": false,
+      "coupling_mode": "ridden"
+    },
+    {
+      "vehicle_number": "4010606",
+      "vehicle_type": "Kiss 1 Kl1/2",
+      "my_same_count_streak": 0,
+      "my_same_count": 0,
+      "my_same_last": null,
+      "my_coupled_count_streak": 1,
+      "my_coupled_count": 1,
+      "my_coupled_last": {
+        "timestamp": "2026-04-24T05:08:34.473+01:00",
+        "line": "IC747"
+      },
+      "other_same_count_streak": 0,
+      "other_same_count": 0,
+      "other_same_last": null,
+      "other_coupled_count_streak": 0,
+      "other_coupled_count": 2,
+      "other_coupled_last": {
+        "rider_username": "rider_01",
+        "ride": {
+          "timestamp": "2025-04-19T05:11:03.613+01:00",
+          "line": "IC745"
+        }
+      },
+      "highlight_coupled_rides": false,
+      "coupling_mode": "fixed-coupling"
+    }
+  ],
+  "relative_time": "2026-05-02T15:54:09.465+01:00"
+}

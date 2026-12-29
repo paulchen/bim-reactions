@@ -1,0 +1,27 @@
+{
+  "ride_id": 24595,
+  "company": "wlb",
+  "line": "60A",
+  "rider_username": "rider_02",
+  "vehicles": [
+    {
+      "vehicle_number": "6008",
+      "vehicle_type": null,
+      "my_same_count_streak": 0,
+      "my_same_count": 0,
+      "my_same_last": null,
+      "my_coupled_count_streak": 0,
+      "my_coupled_count": 0,
+      "my_coupled_last": null,
+      "other_same_count_streak": 0,
+      "other_same_count": 0,
+      "other_same_last": null,
+      "other_coupled_count_streak": 0,
+      "other_coupled_count": 0,
+      "other_coupled_last": null,
+      "highlight_coupled_rides": false,
+      "coupling_mode": "ridden"
+    }
+  ],
+  "relative_time": "2026-05-30T02:14:24.753+01:00"
+}

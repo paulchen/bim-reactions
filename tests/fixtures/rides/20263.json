@@ -1,0 +1,27 @@
+{
+  "ride_id": 20263,
+  "company": "wb",
+  "line": "WB957",
+  "rider_username": "rider_01",
+  "vehicles": [
+    {
+      "vehicle_number": "4100303",
+      "vehicle_type": null,
+      "my_same_count_streak": 0,
+      "my_same_count": 0,
+      "my_same_last": null,
+      "my_coupled_count_streak": 0,
+      "my_coupled_count": 0,
+      "my_coupled_last": null,
+      "other_same_count_streak": 0,
+      "other_same_count": 0,
+      "other_same_last": null,
+      "other_coupled_count_streak": 0,
+      "other_coupled_count": 0,
+      "other_coupled_last": null,
+      "highlight_coupled_rides": false,
+      "coupling_mode": "ridden"
+    }
+  ],
+  "relative_time": "2026-04-09T15:11:09.918+01:00"
+}

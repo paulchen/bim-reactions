@@ -1,0 +1,10 @@
+services:
+  bim-reactions:
+    build: .
+    environment:
+      MY_USERNAME: ${MY_USERNAME:?Set MY_USERNAME}
+      RIDER_REACTIONS: ${RIDER_REACTIONS:?Set RIDER_REACTIONS to a JSON object}
+      BIND_ADDRESS: ${BIND_ADDRESS:-0.0.0.0}
+      PORT: "${PORT:-6789}"
+    ports:
+      - "${PORT:-6789}:${PORT:-6789}"

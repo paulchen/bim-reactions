@@ -1,0 +1,144 @@
+{
+  "ride_id": 24108,
+  "company": "wb",
+  "line": "WB927",
+  "rider_username": "rider_02",
+  "vehicles": [
+    {
+      "vehicle_number": "4010124",
+      "vehicle_type": "Kiss 3 Kl2+",
+      "my_same_count_streak": 1,
+      "my_same_count": 1,
+      "my_same_last": {
+        "timestamp": "2025-02-06T05:26:02.132+01:00",
+        "line": "WB925"
+      },
+      "my_coupled_count_streak": 2,
+      "my_coupled_count": 2,
+      "my_coupled_last": {
+        "timestamp": "2025-03-07T06:31:47.794+01:00",
+        "line": "WB927"
+      },
+      "other_same_count_streak": 0,
+      "other_same_count": 0,
+      "other_same_last": null,
+      "other_coupled_count_streak": 0,
+      "other_coupled_count": 0,
+      "other_coupled_last": null,
+      "highlight_coupled_rides": false,
+      "coupling_mode": "fixed-coupling"
+    },
+    {
+      "vehicle_number": "4010224",
+      "vehicle_type": "Kiss 3 Kl2",
+      "my_same_count_streak": 1,
+      "my_same_count": 1,
+      "my_same_last": {
+        "timestamp": "2025-03-07T06:31:47.794+01:00",
+        "line": "WB927"
+      },
+      "my_coupled_count_streak": 2,
+      "my_coupled_count": 2,
+      "my_coupled_last": {
+        "timestamp": "2025-02-06T05:26:02.132+01:00",
+        "line": "WB925"
+      },
+      "other_same_count_streak": 0,
+      "other_same_count": 0,
+      "other_same_last": null,
+      "other_coupled_count_streak": 0,
+      "other_coupled_count": 0,
+      "other_coupled_last": null,
+      "highlight_coupled_rides": false,
+      "coupling_mode": "fixed-coupling"
+    },
+    {
+      "vehicle_number": "4010324",
+      "vehicle_type": "Kiss 3 Kl2",
+      "my_same_count_streak": 1,
+      "my_same_count": 1,
+      "my_same_last": {
+        "timestamp": "2025-01-30T06:54:46.225+01:00",
+        "line": "WB925"
+      },
+      "my_coupled_count_streak": 2,
+      "my_coupled_count": 2,
+      "my_coupled_last": {
+        "timestamp": "2025-03-07T06:31:47.794+01:00",
+        "line": "WB927"
+      },
+      "other_same_count_streak": 0,
+      "other_same_count": 0,
+      "other_same_last": null,
+      "other_coupled_count_streak": 0,
+      "other_coupled_count": 0,
+      "other_coupled_last": null,
+      "highlight_coupled_rides": false,
+      "coupling_mode": "fixed-coupling"
+    },
+    {
+      "vehicle_number": "4010424",
+      "vehicle_type": "Kiss 3 Kl2",
+      "my_same_count_streak": 0,
+      "my_same_count": 0,
+      "my_same_last": null,
+      "my_coupled_count_streak": 3,
+      "my_coupled_count": 3,
+      "my_coupled_last": {
+        "timestamp": "2025-03-07T06:31:47.794+01:00",
+        "line": "WB927"
+      },
+      "other_same_count_streak": 0,
+      "other_same_count": 0,
+      "other_same_last": null,
+      "other_coupled_count_streak": 0,
+      "other_coupled_count": 0,
+      "other_coupled_last": null,
+      "highlight_coupled_rides": false,
+      "coupling_mode": "fixed-coupling"
+    },
+    {
+      "vehicle_number": "4010524",
+      "vehicle_type": "Kiss 3 Kl2",
+      "my_same_count_streak": 0,
+      "my_same_count": 0,
+      "my_same_last": null,
+      "my_coupled_count_streak": 3,
+      "my_coupled_count": 3,
+      "my_coupled_last": {
+        "timestamp": "2025-03-07T06:31:47.794+01:00",
+        "line": "WB927"
+      },
+      "other_same_count_streak": 0,
+      "other_same_count": 0,
+      "other_same_last": null,
+      "other_coupled_count_streak": 0,
+      "other_coupled_count": 0,
+      "other_coupled_last": null,
+      "highlight_coupled_rides": false,
+      "coupling_mode": "ridden"
+    },
+    {
+      "vehicle_number": "4010624",
+      "vehicle_type": "Kiss 3 Kl1/2+",
+      "my_same_count_streak": 0,
+      "my_same_count": 0,
+      "my_same_last": null,
+      "my_coupled_count_streak": 3,
+      "my_coupled_count": 3,
+      "my_coupled_last": {
+        "timestamp": "2025-03-07T06:31:47.794+01:00",
+        "line": "WB927"
+      },
+      "other_same_count_streak": 0,
+      "other_same_count": 0,
+      "other_same_last": null,
+      "other_coupled_count_streak": 0,
+      "other_coupled_count": 0,
+      "other_coupled_last": null,
+      "highlight_coupled_rides": false,
+      "coupling_mode": "fixed-coupling"
+    }
+  ],
+  "relative_time": "2026-12-17T06:36:31.675+02:00"
+}

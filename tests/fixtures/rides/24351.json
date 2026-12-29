@@ -1,0 +1,153 @@
+{
+  "ride_id": 24351,
+  "company": "oebb",
+  "line": "CJX9",
+  "rider_username": "rider_02",
+  "vehicles": [
+    {
+      "vehicle_number": "4736115",
+      "vehicle_type": "4736",
+      "my_same_count_streak": 0,
+      "my_same_count": 0,
+      "my_same_last": null,
+      "my_coupled_count_streak": 0,
+      "my_coupled_count": 0,
+      "my_coupled_last": null,
+      "other_same_count_streak": 0,
+      "other_same_count": 0,
+      "other_same_last": null,
+      "other_coupled_count_streak": 1,
+      "other_coupled_count": 1,
+      "other_coupled_last": {
+        "rider_username": "rider_06",
+        "ride": {
+          "timestamp": "2026-07-04T19:07:36.036+02:00",
+          "line": "CJX9"
+        }
+      },
+      "highlight_coupled_rides": false,
+      "coupling_mode": "ridden"
+    },
+    {
+      "vehicle_number": "7036215",
+      "vehicle_type": "4736",
+      "my_same_count_streak": 0,
+      "my_same_count": 0,
+      "my_same_last": null,
+      "my_coupled_count_streak": 0,
+      "my_coupled_count": 0,
+      "my_coupled_last": null,
+      "other_same_count_streak": 1,
+      "other_same_count": 1,
+      "other_same_last": {
+        "rider_username": "rider_06",
+        "ride": {
+          "timestamp": "2026-07-04T19:07:36.036+02:00",
+          "line": "CJX9"
+        }
+      },
+      "other_coupled_count_streak": 0,
+      "other_coupled_count": 0,
+      "other_coupled_last": null,
+      "highlight_coupled_rides": false,
+      "coupling_mode": "fixed-coupling"
+    },
+    {
+      "vehicle_number": "7036315",
+      "vehicle_type": "4736",
+      "my_same_count_streak": 0,
+      "my_same_count": 0,
+      "my_same_last": null,
+      "my_coupled_count_streak": 0,
+      "my_coupled_count": 0,
+      "my_coupled_last": null,
+      "other_same_count_streak": 0,
+      "other_same_count": 0,
+      "other_same_last": null,
+      "other_coupled_count_streak": 1,
+      "other_coupled_count": 1,
+      "other_coupled_last": {
+        "rider_username": "rider_06",
+        "ride": {
+          "timestamp": "2026-07-04T19:07:36.036+02:00",
+          "line": "CJX9"
+        }
+      },
+      "highlight_coupled_rides": false,
+      "coupling_mode": "fixed-coupling"
+    },
+    {
+      "vehicle_number": "7036415",
+      "vehicle_type": "4736",
+      "my_same_count_streak": 0,
+      "my_same_count": 0,
+      "my_same_last": null,
+      "my_coupled_count_streak": 0,
+      "my_coupled_count": 0,
+      "my_coupled_last": null,
+      "other_same_count_streak": 0,
+      "other_same_count": 0,
+      "other_same_last": null,
+      "other_coupled_count_streak": 1,
+      "other_coupled_count": 1,
+      "other_coupled_last": {
+        "rider_username": "rider_06",
+        "ride": {
+          "timestamp": "2026-07-04T19:07:36.036+02:00",
+          "line": "CJX9"
+        }
+      },
+      "highlight_coupled_rides": false,
+      "coupling_mode": "fixed-coupling"
+    },
+    {
+      "vehicle_number": "7036515",
+      "vehicle_type": "4736",
+      "my_same_count_streak": 0,
+      "my_same_count": 0,
+      "my_same_last": null,
+      "my_coupled_count_streak": 0,
+      "my_coupled_count": 0,
+      "my_coupled_last": null,
+      "other_same_count_streak": 0,
+      "other_same_count": 0,
+      "other_same_last": null,
+      "other_coupled_count_streak": 1,
+      "other_coupled_count": 1,
+      "other_coupled_last": {
+        "rider_username": "rider_06",
+        "ride": {
+          "timestamp": "2026-07-04T19:07:36.036+02:00",
+          "line": "CJX9"
+        }
+      },
+      "highlight_coupled_rides": false,
+      "coupling_mode": "fixed-coupling"
+    },
+    {
+      "vehicle_number": "4736615",
+      "vehicle_type": "4736",
+      "my_same_count_streak": 0,
+      "my_same_count": 0,
+      "my_same_last": null,
+      "my_coupled_count_streak": 0,
+      "my_coupled_count": 0,
+      "my_coupled_last": null,
+      "other_same_count_streak": 0,
+      "other_same_count": 0,
+      "other_same_last": null,
+      "other_coupled_count_streak": 1,
+      "other_coupled_count": 1,
+      "other_coupled_last": {
+        "rider_username": "rider_06",
+        "ride": {
+          "timestamp": "2026-07-04T19:07:36.036+02:00",
+          "line": "CJX9"
+        }
+      },
+      "highlight_coupled_rides": false,
+      "coupling_mode": "fixed-coupling"
+    }
+  ],
+  "relative_time": "2026-11-16T18:54:57.309+01:00"
+}

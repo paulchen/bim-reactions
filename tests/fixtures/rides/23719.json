@@ -1,0 +1,33 @@
+{
+  "ride_id": 23719,
+  "company": "oebb",
+  "line": "R95",
+  "rider_username": "rider_02",
+  "vehicles": [
+    {
+      "vehicle_number": "5047091",
+      "vehicle_type": "5047",
+      "my_same_count_streak": 0,
+      "my_same_count": 0,
+      "my_same_last": null,
+      "my_coupled_count_streak": 0,
+      "my_coupled_count": 0,
+      "my_coupled_last": null,
+      "other_same_count_streak": 1,
+      "other_same_count": 1,
+      "other_same_last": {
+        "rider_username": "rider_05",
+        "ride": {
+          "timestamp": "2026-03-18T12:54:00.481+01:00",
+          "line": "R95"
+        }
+      },
+      "other_coupled_count_streak": 0,
+      "other_coupled_count": 0,
+      "other_coupled_last": null,
+      "highlight_coupled_rides": false,
+      "coupling_mode": "ridden"
+    }
+  ],
+  "relative_time": "2026-09-15T12:54:11.359+02:00"
+}

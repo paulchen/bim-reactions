@@ -1,0 +1,36 @@
+{
+  "ride_id": 24629,
+  "company": "wl",
+  "line": "63A",
+  "rider_username": "rider_02",
+  "vehicles": [
+    {
+      "vehicle_number": "8925",
+      "vehicle_type": "NG265MB",
+      "my_same_count_streak": 0,
+      "my_same_count": 7,
+      "my_same_last": {
+        "timestamp": "2026-01-07T13:13:47.943+02:00",
+        "line": "7A"
+      },
+      "my_coupled_count_streak": 0,
+      "my_coupled_count": 0,
+      "my_coupled_last": null,
+      "other_same_count_streak": 1,
+      "other_same_count": 8,
+      "other_same_last": {
+        "rider_username": "rider_05",
+        "ride": {
+          "timestamp": "2026-06-12T13:41:11.745+01:00",
+          "line": "35A"
+        }
+      },
+      "other_coupled_count_streak": 0,
+      "other_coupled_count": 0,
+      "other_coupled_last": null,
+      "highlight_coupled_rides": false,
+      "coupling_mode": "ridden"
+    }
+  ],
+  "relative_time": "2026-06-14T10:32:43.986+01:00"
+}

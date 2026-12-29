@@ -1,0 +1,36 @@
+{
+  "ride_id": 23906,
+  "company": "wl",
+  "line": "6",
+  "rider_username": "rider_01",
+  "vehicles": [
+    {
+      "vehicle_number": "320",
+      "vehicle_type": "D",
+      "my_same_count_streak": 0,
+      "my_same_count": 7,
+      "my_same_last": {
+        "timestamp": "2024-03-07T22:20:57.338+02:00",
+        "line": "71"
+      },
+      "my_coupled_count_streak": 0,
+      "my_coupled_count": 0,
+      "my_coupled_last": null,
+      "other_same_count_streak": 1,
+      "other_same_count": 4,
+      "other_same_last": {
+        "rider_username": "rider_04",
+        "ride": {
+          "timestamp": "2025-10-21T17:42:28.069+01:00",
+          "line": "71"
+        }
+      },
+      "other_coupled_count_streak": 0,
+      "other_coupled_count": 0,
+      "other_coupled_last": null,
+      "highlight_coupled_rides": false,
+      "coupling_mode": "ridden"
+    }
+  ],
+  "relative_time": "2026-05-20T00:35:18.331+02:00"
+}

@@ -1,0 +1,30 @@
+{
+  "ride_id": 24651,
+  "company": "pb",
+  "line": "311",
+  "rider_username": "rider_02",
+  "vehicles": [
+    {
+      "vehicle_number": "15035",
+      "vehicle_type": null,
+      "my_same_count_streak": 19,
+      "my_same_count": 19,
+      "my_same_last": {
+        "timestamp": "2026-07-03T21:21:03.435+01:00",
+        "line": "311"
+      },
+      "my_coupled_count_streak": 0,
+      "my_coupled_count": 0,
+      "my_coupled_last": null,
+      "other_same_count_streak": 0,
+      "other_same_count": 0,
+      "other_same_last": null,
+      "other_coupled_count_streak": 0,
+      "other_coupled_count": 0,
+      "other_coupled_last": null,
+      "highlight_coupled_rides": false,
+      "coupling_mode": "ridden"
+    }
+  ],
+  "relative_time": "2026-07-31T21:20:49.192+01:00"
+}

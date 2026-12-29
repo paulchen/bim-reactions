@@ -1,0 +1,225 @@
+{
+  "ride_id": 24631,
+  "company": "wl",
+  "line": "U1",
+  "rider_username": "rider_01",
+  "vehicles": [
+    {
+      "vehicle_number": "3849",
+      "vehicle_type": "v",
+      "my_same_count_streak": 0,
+      "my_same_count": 1,
+      "my_same_last": {
+        "timestamp": "2024-03-29T16:42:22.818+01:00",
+        "line": "U1"
+      },
+      "my_coupled_count_streak": 1,
+      "my_coupled_count": 36,
+      "my_coupled_last": {
+        "timestamp": "2026-02-05T07:47:47.906+01:00",
+        "line": "U1"
+      },
+      "other_same_count_streak": 1,
+      "other_same_count": 4,
+      "other_same_last": {
+        "rider_username": "rider_04",
+        "ride": {
+          "timestamp": "2024-07-15T01:16:18.692+02:00",
+          "line": "U1"
+        }
+      },
+      "other_coupled_count_streak": 0,
+      "other_coupled_count": 76,
+      "other_coupled_last": {
+        "rider_username": "rider_04",
+        "ride": {
+          "timestamp": "2026-02-04T19:14:28.731+01:00",
+          "line": "U1"
+        }
+      },
+      "highlight_coupled_rides": false,
+      "coupling_mode": "fixed-coupling"
+    },
+    {
+      "vehicle_number": "2449",
+      "vehicle_type": "V",
+      "my_same_count_streak": 1,
+      "my_same_count": 4,
+      "my_same_last": {
+        "timestamp": "2026-02-05T07:47:47.906+01:00",
+        "line": "U1"
+      },
+      "my_coupled_count_streak": 0,
+      "my_coupled_count": 33,
+      "my_coupled_last": {
+        "timestamp": "2026-01-15T05:07:01.902+01:00",
+        "line": "U1"
+      },
+      "other_same_count_streak": 0,
+      "other_same_count": 12,
+      "other_same_last": {
+        "rider_username": "rider_04",
+        "ride": {
+          "timestamp": "2026-01-18T14:51:21.879+01:00",
+          "line": "U1"
+        }
+      },
+      "other_coupled_count_streak": 3,
+      "other_coupled_count": 68,
+      "other_coupled_last": {
+        "rider_username": "rider_04",
+        "ride": {
+          "timestamp": "2026-02-04T19:14:28.731+01:00",
+          "line": "U1"
+        }
+      },
+      "highlight_coupled_rides": false,
+      "coupling_mode": "fixed-coupling"
+    },
+    {
+      "vehicle_number": "2849",
+      "vehicle_type": "V",
+      "my_same_count_streak": 1,
+      "my_same_count": 13,
+      "my_same_last": {
+        "timestamp": "2025-07-31T02:38:31.278+02:00",
+        "line": "U4"
+      },
+      "my_coupled_count_streak": 1,
+      "my_coupled_count": 24,
+      "my_coupled_last": {
+        "timestamp": "2026-02-05T07:47:47.906+01:00",
+        "line": "U1"
+      },
+      "other_same_count_streak": 0,
+      "other_same_count": 14,
+      "other_same_last": {
+        "rider_username": "rider_04",
+        "ride": {
+          "timestamp": "2025-06-22T19:04:40.806+02:00",
+          "line": "U4"
+        }
+      },
+      "other_coupled_count_streak": 0,
+      "other_coupled_count": 66,
+      "other_coupled_last": {
+        "rider_username": "rider_04",
+        "ride": {
+          "timestamp": "2026-02-04T19:14:28.731+01:00",
+          "line": "U1"
+        }
+      },
+      "highlight_coupled_rides": false,
+      "coupling_mode": "fixed-coupling"
+    },
+    {
+      "vehicle_number": "2850",
+      "vehicle_type": "V",
+      "my_same_count_streak": 1,
+      "my_same_count": 12,
+      "my_same_last": {
+        "timestamp": "2026-01-15T05:07:01.902+01:00",
+        "line": "U1"
+      },
+      "my_coupled_count_streak": 1,
+      "my_coupled_count": 25,
+      "my_coupled_last": {
+        "timestamp": "2026-02-05T07:47:47.906+01:00",
+        "line": "U1"
+      },
+      "other_same_count_streak": 0,
+      "other_same_count": 26,
+      "other_same_last": {
+        "rider_username": "rider_04",
+        "ride": {
+          "timestamp": "2025-12-19T22:25:01.917+02:00",
+          "line": "U1"
+        }
+      },
+      "other_coupled_count_streak": 0,
+      "other_coupled_count": 54,
+      "other_coupled_last": {
+        "rider_username": "rider_04",
+        "ride": {
+          "timestamp": "2026-02-04T19:14:28.731+01:00",
+          "line": "U1"
+        }
+      },
+      "highlight_coupled_rides": false,
+      "coupling_mode": "fixed-coupling"
+    },
+    {
+      "vehicle_number": "2450",
+      "vehicle_type": "V",
+      "my_same_count_streak": 0,
+      "my_same_count": 6,
+      "my_same_last": {
+        "timestamp": "2025-08-19T17:09:32.713+02:00",
+        "line": "U4"
+      },
+      "my_coupled_count_streak": 1,
+      "my_coupled_count": 31,
+      "my_coupled_last": {
+        "timestamp": "2026-02-05T07:47:47.906+01:00",
+        "line": "U1"
+      },
+      "other_same_count_streak": 2,
+      "other_same_count": 8,
+      "other_same_last": {
+        "rider_username": "rider_04",
+        "ride": {
+          "timestamp": "2026-02-04T19:14:28.731+01:00",
+          "line": "U1"
+        }
+      },
+      "other_coupled_count_streak": 0,
+      "other_coupled_count": 72,
+      "other_coupled_last": {
+        "rider_username": "rider_04",
+        "ride": {
+          "timestamp": "2026-01-18T14:51:21.879+01:00",
+          "line": "U1"
+        }
+      },
+      "highlight_coupled_rides": false,
+      "coupling_mode": "ridden"
+    },
+    {
+      "vehicle_number": "3850",
+      "vehicle_type": "v",
+      "my_same_count_streak": 0,
+      "my_same_count": 1,
+      "my_same_last": {
+        "timestamp": "2022-05-18T23:17:26.338+01:00",
+        "line": "U1"
+      },
+      "my_coupled_count_streak": 1,
+      "my_coupled_count": 36,
+      "my_coupled_last": {
+        "timestamp": "2026-02-05T07:47:47.906+01:00",
+        "line": "U1"
+      },
+      "other_same_count_streak": 1,
+      "other_same_count": 13,
+      "other_same_last": {
+        "rider_username": "rider_04",
+        "ride": {
+          "timestamp": "2026-01-17T14:15:14.068+01:00",
+          "line": "U1"
+        }
+      },
+      "other_coupled_count_streak": 0,
+      "other_coupled_count": 67,
+      "other_coupled_last": {
+        "rider_username": "rider_04",
+        "ride": {
+          "timestamp": "2026-02-04T19:14:28.731+01:00",
+          "line": "U1"
+        }
+      },
+      "highlight_coupled_rides": false,
+      "coupling_mode": "fixed-coupling"
+    }
+  ],
+  "relative_time": "2026-02-13T00:29:02.268+01:00"
+}
