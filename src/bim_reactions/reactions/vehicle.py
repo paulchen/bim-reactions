@@ -29,7 +29,7 @@ def vehicle_reactions(vehicle: str, company: str) -> list[str]:
 
     try:
         number = int(vehicle)
-    except (ValueError, TypeError):
+    except ValueError, TypeError:
         number = None
     if (
         number is not None

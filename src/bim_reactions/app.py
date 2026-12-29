@@ -35,7 +35,7 @@ def read_payload():
         if len(body) != length:
             raise ValueError("Incomplete request body")
         return json.loads(body.decode("utf-8"), parse_constant=reject_non_json_constant)
-    except (ValueError, RecursionError, ClientDisconnected):
+    except ValueError, RecursionError, ClientDisconnected:
         raise InvalidJSON()
 
 

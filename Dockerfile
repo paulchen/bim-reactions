@@ -1,4 +1,4 @@
-FROM python:3.13-slim
+FROM python:3.15.3-slim
 
 WORKDIR /app
 COPY --from=ghcr.io/astral-sh/uv:0.14.0 /uv /usr/local/bin/uv
